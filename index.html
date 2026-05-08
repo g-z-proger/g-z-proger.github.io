@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Project home site for g-z-proger: open source experiments, tools, and practical code."
+    />
+    <title>g-z-proger | Project Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scene" aria-hidden="true">
+      <div class="blob blob-a"></div>
+      <div class="blob blob-b"></div>
+      <div class="grid"></div>
+    </div>
+
+    <header class="site-header reveal" id="top">
+      <a class="brand" href="https://github.com/g-z-proger" target="_blank" rel="noreferrer">
+        <span class="brand-mark">GZ</span>
+        <span class="brand-text">g-z-proger</span>
+      </a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#connect">Connect</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <p class="tag">Open source • experiments • practical tooling</p>
+        <h1>Building useful software in public.</h1>
+        <p class="intro">
+          This is the project home for <strong>g-z-proger</strong>. Explore repositories,
+          follow ongoing work, and jump directly into code.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/g-z-proger" target="_blank" rel="noreferrer">
+            View GitHub Profile
+          </a>
+          <a class="btn btn-ghost" href="#projects">Browse Highlights</a>
+        </div>
+        <ul class="quick-stats" aria-label="Profile quick stats">
+          <li>
+            <span class="k">Platform</span>
+            <span class="v">GitHub</span>
+          </li>
+          <li>
+            <span class="k">Focus</span>
+            <span class="v">Developer Projects</span>
+          </li>
+          <li>
+            <span class="k">Updated</span>
+            <span class="v" id="today-date">May 2026</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="about reveal" id="about">
+        <h2>About This Site</h2>
+        <p>
+          A lightweight, responsive landing page that points visitors to repositories,
+          project goals, and collaboration channels.
+        </p>
+      </section>
+
+      <section class="projects reveal" id="projects">
+        <div class="section-head">
+          <h2>Project Highlights</h2>
+          <a href="https://github.com/g-z-proger?tab=repositories" target="_blank" rel="noreferrer">
+            See all repositories
+          </a>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Active Repositories</h3>
+            <p>
+              Track current work and latest commits from the public repo list.
+            </p>
+            <a href="https://github.com/g-z-proger?tab=repositories" target="_blank" rel="noreferrer">
+              Open repositories
+            </a>
+          </article>
+
+          <article class="card">
+            <h3>Project Discussions</h3>
+            <p>
+              Follow development notes, issues, and roadmap decisions in each repository.
+            </p>
+            <a href="https://github.com/g-z-proger" target="_blank" rel="noreferrer">
+              Visit profile
+            </a>
+          </article>
+
+          <article class="card">
+            <h3>Collaboration</h3>
+            <p>
+              Contributions are welcome. Fork, open issues, and suggest improvements.
+            </p>
+            <a href="https://github.com/g-z-proger?tab=repositories" target="_blank" rel="noreferrer">
+              Start contributing
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="connect reveal" id="connect">
+        <h2>Connect</h2>
+        <p>Find and follow the work directly on GitHub.</p>
+        <a class="btn btn-primary" href="https://github.com/g-z-proger" target="_blank" rel="noreferrer">
+          github.com/g-z-proger
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal">
+      <p>© <span id="year"></span> g-z-proger. Built for fast discovery.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
